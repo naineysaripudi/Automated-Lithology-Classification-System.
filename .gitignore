@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Datasets and training artifacts
+dataset/
+synthetic_dataset/
+confusion_matrix.png
+classification_report.txt
+model.h5
+
+# Local environment variables
+.env
